@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-labelledby="td"><title id="td">Un reloj, una cartera casi vacía y un foco con signo de interrogación</title>
+<style>
+  .dg-min, .dg-hora { transform-origin: 60px 76px; }
+  .dg-foco, .dg-moneda { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: no-preference) {
+    .dg-min { animation: dg-giro 8s linear infinite; }
+    .dg-hora { animation: dg-giro 96s linear infinite; }
+    .dg-rayos { animation: dg-luz 2.4s ease-in-out infinite; }
+    .dg-foco { animation: dg-foco 2.4s ease-in-out infinite; }
+    .dg-moneda { animation: dg-moneda 3s ease-in-out infinite; }
+  }
+  @keyframes dg-giro { to { transform: rotate(360deg); } }
+  @keyframes dg-luz { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+  @keyframes dg-foco { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+  @keyframes dg-moneda { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-4px) rotate(12deg); } }
+</style>
+<g stroke="#4A141D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="120" cy="78" rx="112" ry="62" fill="#F6E8E4" stroke="none"/>
+<ellipse cx="120" cy="134" rx="96" ry="6" fill="#4A141D" opacity=".12" stroke="none"/>
+<!-- reloj: horarios -->
+<path d="M34 46l-8-8M86 46l8-8" stroke-width="3"/>
+<circle cx="60" cy="76" r="36" fill="#FFFAF2"/>
+<circle cx="60" cy="76" r="29" fill="none" stroke="#D9A9AD" stroke-width="2"/>
+<path d="M60 51v5M60 96v5M35 76h5M80 76h5" stroke-width="2.2"/>
+<path class="dg-min" d="M60 76V54" stroke="#7E1F2B" stroke-width="3"/>
+<path class="dg-hora" d="M60 76l11 8" stroke="#7E1F2B" stroke-width="3.4"/>
+<circle cx="60" cy="76" r="3.2" fill="#D9822B"/>
+<path d="M40 110l-5 10M80 110l5 10" stroke-width="3"/>
+<!-- cartera: ingresos -->
+<rect x="102" y="66" width="62" height="46" rx="9" fill="#7E1F2B"/>
+<path d="M102 80h62" stroke-width="2"/>
+<path d="M140 84h26v18h-26a9 9 0 0 1 0-18z" fill="#A8505B"/>
+<circle cx="142" cy="93" r="3.4" fill="#E3B868" stroke-width="1.8"/>
+<path d="M110 66c10-12 34-14 46 0" fill="none" stroke-width="2.2"/>
+<g class="dg-moneda">
+  <circle cx="176" cy="116" r="8" fill="#F0B24A"/>
+  <path d="M176 112v8" stroke-width="1.8"/>
+</g>
+<!-- foco: orientación y conocimientos -->
+<g class="dg-foco">
+  <path d="M200 28a22 22 0 0 0-13 40c3 2.4 4 5 4 8h18c0-3 1-5.6 4-8a22 22 0 0 0-13-40z" fill="#E3B868"/>
+  <rect x="191" y="78" width="18" height="7" rx="2" fill="#D9A9AD"/>
+  <rect x="193" y="87" width="14" height="6" rx="2" fill="#D9A9AD"/>
+  <text x="200" y="61" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#7E1F2B" stroke="none">?</text>
+</g>
+<path class="dg-rayos" d="M228 34l6-4M231 50h7M172 24l-5-5" stroke="#D9822B" stroke-width="2.2"/>
+<path d="M110 30v8M106 34h8" stroke="#A8505B" stroke-width="2"/>
+</g></svg>

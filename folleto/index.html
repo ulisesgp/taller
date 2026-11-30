@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Del molde a tu vela · Folleto de Auram</title>
+  <meta name="description" content="Folleto interactivo del programa de responsabilidad social de Auram: taller gratuito y en línea «Del molde a tu vela». Práctica No. 4 · Ética y Responsabilidad Social · CECyT 13, IPN.">
+  <meta name="theme-color" content="#1C080B">
+  <link rel="icon" href="img/logo/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#folleto">Saltar al folleto</a>
+
+  <!-- Íconos (dibujados para este proyecto) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-flip" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></symbol>
+    <symbol id="i-closed" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v3h-4a2 2 0 0 0 0 4h4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21H3zM9 21v-6h6v6"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M14.5 9h-3.8a1.8 1.8 0 0 0 0 3.6h2.6a1.8 1.8 0 0 1 0 3.6H9.5"/></symbol>
+    <symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L6 11.5M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7l-1.4-2.4M14 16l-3 3 3 3M8.3 13.7 6 11.5l-3 .8M9.3 5.9l1.1-1.9a1.8 1.8 0 0 1 3.2 0l4 7M13.6 9.7l4-.6.3-3.9"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><path d="M4 5h16v11H4zM2 20h20"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="a-copo" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="a-destello" viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></symbol>
+    <symbol id="a-lavanda" viewBox="0 0 24 24"><path d="M7 23c1-7 3-13 7-20" fill="none" stroke="#7D9A6C" stroke-width="1.4" stroke-linecap="round"/><g fill="#B49AD4"><ellipse cx="14" cy="4" rx="1.6" ry="2.4" transform="rotate(25 14 4)"/><ellipse cx="11.5" cy="8" rx="1.6" ry="2.4" transform="rotate(-25 11.5 8)"/><ellipse cx="14.5" cy="9.5" rx="1.6" ry="2.4" transform="rotate(30 14.5 9.5)"/><ellipse cx="10.5" cy="12.5" rx="1.6" ry="2.4" transform="rotate(-25 10.5 12.5)"/><ellipse cx="13" cy="14.5" rx="1.6" ry="2.4" transform="rotate(30 13 14.5)"/></g></symbol>
+    <symbol id="a-naranja" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#F3A541"/><circle cx="12" cy="12" r="7" fill="#FFD58A"/><path d="M12 5v14M5 12h14M7 7l10 10M17 7 7 17" stroke="#F3A541" stroke-width="1"/></symbol>
+    <symbol id="a-menta" viewBox="0 0 24 24"><path d="M5 21C3 12 9 4 20 3c1 11-6 18-15 18z" fill="#8CC27A"/><path d="M5 21C9 15 13 9 19 4" fill="none" stroke="#5E8F4E" stroke-width="1.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6.5-4.5-9.5-.6 2.2-1.6 3.6-3 4.5C11 7.5 10 4.8 10 2 7 4.5 5 8.6 5 12.5A7 7 0 0 0 12 22z"/><path d="M12 22a3 3 0 0 0 3-3c0-2-1.6-3-3-5-1.4 2-3 3-3 5a3 3 0 0 0 3 3z"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <h1 class="brand">
+      <span class="brand__sello"><img class="brand__logo" src="img/logo/auram-emblema.png" alt="" width="40" height="40"></span>
+      <span class="brand__text"><span class="brand__name">Auram</span><span class="brand__prog">Aromas que abrazan tu hogar</span></span>
+    </h1>
+    <div class="topbar__actions">
+      <button class="btn btn--ghost" id="btn-pantalla" type="button" aria-label="Pantalla completa" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg><span class="hide-md" aria-hidden="true">Pantalla completa</span>
+      </button>
+      <button class="btn btn--ghost" id="btn-cara" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-flip"/></svg><span id="btn-cara-texto">Ver interior</span>
+      </button>
+      <button class="btn btn--ghost" id="btn-cerrar" type="button" aria-label="Cerrar folleto">
+        <svg class="icon" aria-hidden="true"><use href="#i-closed"/></svg><span aria-hidden="true">Cerrar<span class="hide-sm"> folleto</span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="ambiente" id="ambiente" aria-hidden="true"></div>
+
+  <main class="stage" id="folleto" tabindex="-1" aria-roledescription="folleto" aria-label="Folleto interactivo «Del molde a tu vela»">
+    <div class="mesa-sombra" aria-hidden="true"></div>
+
+    <div class="sheet" id="sheet">
+
+      <!-- ===================== CARA INTERIOR ===================== -->
+
+      <!-- Panel 2 · Diagnóstico -->
+      <section class="face face--front" data-face="diagnostico" data-col="0" aria-labelledby="h-diagnostico">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num">02</span>Diagnóstico</p>
+          <h2 id="h-diagnostico">¿Qué vive nuestra comunidad?</h2>
+          <img class="ilus ilus--ancha" src="img/diagnostico.svg" width="240" height="150" alt="Ilustración: un reloj, una cartera casi vacía y un foco con signo de interrogación.">
+          <ul class="puntos">
+            <li><span class="puntos__icono" aria-hidden="true"><svg class="icon"><use href="#i-wallet"/></svg></span>
+              <p>Muchos estudiantes y jóvenes de la comunidad enfrentan <strong>dificultades económicas</strong>.</p></li>
+            <li><span class="puntos__icono" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+              <p>Necesitan generar ingresos, pero <strong>los empleos no se adaptan a sus horarios</strong>.</p></li>
+            <li><span class="puntos__icono" aria-hidden="true"><svg class="icon"><use href="#i-bulb"/></svg></span>
+              <p>Quienes quieren emprender <strong>no tienen los conocimientos, la orientación ni los recursos</strong> para iniciar un pequeño negocio.</p></li>
+          </ul>
+          <p class="nota nota--ambar">
+            <svg class="icon" aria-hidden="true"><use href="#i-flame"/></svg>
+            <span>Por eso creamos el taller <strong>«Del molde a tu vela»</strong>.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Panel 3 · Fundamentación -->
+      <section class="face face--front" data-face="fundamentacion" data-col="1" aria-labelledby="h-fundamentacion">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num">03</span>Fundamentación</p>
+          <h2 id="h-fundamentacion">Los datos lo confirman</h2>
+
+          <div class="cifra cifra--grande">
+            <p class="cifra__valor"><span class="contador" data-valor="30.4" data-decimales="1">30.4</span> <span class="cifra__unidad">millones</span></p>
+            <p class="cifra__texto">de jóvenes de 15 a 29 años en México <span class="fecha">(1.er trimestre de 2025)</span>.</p>
+            <div class="barra" role="img" aria-label="De ellos, 15.9 millones son económicamente activos y 14.5 millones no tienen actividad económica.">
+              <span class="barra__parte barra__parte--a" style="--p: 52.3%"></span>
+              <span class="barra__parte barra__parte--b" style="--p: 47.7%"></span>
+            </div>
+            <ul class="leyenda" aria-hidden="true">
+              <li><span class="leyenda__punto leyenda__punto--a"></span><strong>15.9 millones</strong> económicamente activos</li>
+              <li><span class="leyenda__punto leyenda__punto--b"></span><strong>14.5 millones</strong> sin actividad económica</li>
+            </ul>
+          </div>
+
+          <div class="cifras-par">
+            <div class="cifra">
+              <p class="cifra__valor"><span class="contador" data-valor="58.8" data-decimales="1" data-sufijo=" %">58.8 %</span></p>
+              <p class="cifra__texto">de los jóvenes ocupados trabajaba en la informalidad <span class="fecha">(1.er trim. 2025)</span>.</p>
+            </div>
+            <div class="cifra">
+              <p class="cifra__valor"><span class="contador" data-valor="59.3" data-decimales="1" data-sufijo=" %">59.3 %</span></p>
+              <p class="cifra__texto">de los jóvenes ocupados, en la informalidad <span class="fecha">(2.º trim. 2025)</span>.</p>
+            </div>
+          </div>
+
+          <div class="cifras-par">
+            <div class="cifra">
+              <p class="cifra__valor"><span class="cifra__pre">Más de </span><span class="contador" data-valor="2" data-decimales="0">2</span> <span class="cifra__unidad">millones</span></p>
+              <p class="cifra__texto">de jóvenes de 15 a 29 años en la Ciudad de México <span class="fecha">(2.º trim. 2025)</span>.</p>
+            </div>
+            <div class="cifra">
+              <p class="cifra__valor"><span class="contador" data-valor="7870" data-decimales="0" data-prefijo="$">$7,870</span></p>
+              <p class="cifra__texto">ingreso promedio mensual de jóvenes trabajadores mayores de edad <span class="fecha">(2023, CNBV)</span>; poco más de la mitad, en empleos informales.</p>
+            </div>
+          </div>
+
+          <div class="iso">
+            <button class="etiqueta" type="button" aria-expanded="false" aria-controls="pop-iso" data-pop="pop-iso">
+              <svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>ISO 26000
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"/></svg>
+            </button>
+            <span class="iso__ayuda">Toca la etiqueta</span>
+            <div class="pop" id="pop-iso" role="region" aria-label="Qué dice la ISO 26000" hidden>
+              <p class="pop__titulo">ISO 26000 · Responsabilidad social</p>
+              <p>Tema fundamental: <strong>«Participación activa y desarrollo de la comunidad»</strong>, en específico la <strong>creación de empleo</strong> y el <strong>desarrollo de habilidades</strong>.</p>
+              <button class="pop__cerrar" type="button" aria-label="Cerrar explicación de la ISO 26000"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+            </div>
+          </div>
+
+          <div class="nota nota--morada">
+            <p class="nota__titulo">¿Por qué importa?</p>
+            <p>La falta de ingresos propios limita el acceso a materiales escolares, aumenta la presión económica en las familias y eleva el riesgo de abandono escolar.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 4 · Propuesta y objetivo -->
+      <section class="face face--front" data-face="propuesta" data-col="2" aria-labelledby="h-propuesta">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num">04</span>Propuesta y objetivo</p>
+          <h2 id="h-propuesta">Taller «Del molde a tu vela»</h2>
+          <ul class="chips" aria-label="Características del taller">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>Gratuito</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg>En línea</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>A tu ritmo</li>
+          </ul>
+          <img class="ilus ilus--ancha" src="img/propuesta.svg" width="240" height="150" alt="Ilustración: una tableta con una clase en video sobre una vela de muñeco de nieve, rodeada de cera, mecha, esencia y un molde de estrella.">
+          <ul class="checks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Aprende a hacer velas aromáticas <strong>desde casa</strong>.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Poca inversión</strong> y sin gastar en traslados.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Cera, mecha, esencias y <strong>moldes caseros o reutilizables</strong>.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Una base para tu <strong>pequeño emprendimiento</strong>.</span></li>
+          </ul>
+          <figure class="objetivo" id="objetivo">
+            <figcaption class="objetivo__titulo"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Nuestro objetivo</figcaption>
+            <blockquote class="objetivo__texto">«Capacitar de forma gratuita y en línea a 15 personas de nuestra comunidad en la elaboración de velas aromáticas, con especial enfoque en quienes no tienen empleo o no cuentan con un oficio, durante la tercera semana de diciembre de 2026.»</blockquote>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Panel 5 · Estrategias -->
+      <section class="face face--front" data-face="estrategias" data-col="3" aria-labelledby="h-estrategias">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num">05</span>Estrategias</p>
+          <h2 id="h-estrategias">Así lo lograremos</h2>
+          <p class="ayuda"><svg class="icon" aria-hidden="true"><use href="#i-flip"/></svg>Toca cada tarjeta para voltearla.</p>
+          <ol class="tarjetas">
+            <li class="tarjeta">
+              <button class="tarjeta__boton" type="button" aria-pressed="false" aria-labelledby="e1-num e1-titulo" aria-describedby="e1-texto">
+                <span class="tarjeta__cara tarjeta__cara--frente">
+                  <img src="img/estrategia-1.svg" width="200" height="160" alt="Celular con íconos de redes sociales, un megáfono y un formulario de inscripción.">
+                  <span class="tarjeta__info">
+                    <span class="tarjeta__num" id="e1-num">Estrategia I</span>
+                    <span class="tarjeta__titulo" id="e1-titulo">Difusión digital</span>
+                  </span>
+                </span>
+                <span class="tarjeta__cara tarjeta__cara--atras">
+                  <span class="tarjeta__num" aria-hidden="true">I · Difusión digital</span>
+                  <span class="tarjeta__texto" id="e1-texto">Campaña en redes sociales y grupos escolares con banners atractivos y un formulario de inscripción rápida y gratuita para registrarse y recibir con anticipación el acceso a las sesiones.</span>
+                </span>
+              </button>
+            </li>
+            <li class="tarjeta">
+              <button class="tarjeta__boton" type="button" aria-pressed="false" aria-labelledby="e2-num e2-titulo" aria-describedby="e2-texto">
+                <span class="tarjeta__cara tarjeta__cara--frente">
+                  <img src="img/estrategia-2.svg" width="200" height="160" alt="Laptop con la página del taller: una vela de estrella, la lista de materiales (cera, mecha, esencia y molde) y un certificado.">
+                  <span class="tarjeta__info">
+                    <span class="tarjeta__num" id="e2-num">Estrategia II</span>
+                    <span class="tarjeta__titulo" id="e2-titulo">Página web del taller</span>
+                  </span>
+                </span>
+                <span class="tarjeta__cara tarjeta__cara--atras">
+                  <span class="tarjeta__num" aria-hidden="true">II · Página web</span>
+                  <span class="tarjeta__texto" id="e2-texto">Una página para los participantes con la guía de elaboración de las velas, los materiales necesarios y la opción de obtener un certificado del curso.</span>
+                </span>
+              </button>
+            </li>
+            <li class="tarjeta">
+              <button class="tarjeta__boton" type="button" aria-pressed="false" aria-labelledby="e3-num e3-titulo" aria-describedby="e3-texto">
+                <span class="tarjeta__cara tarjeta__cara--frente">
+                  <img src="img/estrategia-3.svg" width="200" height="160" alt="Calculadora, etiqueta de precio, gráfica en crecimiento y velas de pino y pingüino listas para vender.">
+                  <span class="tarjeta__info">
+                    <span class="tarjeta__num" id="e3-num">Estrategia III</span>
+                    <span class="tarjeta__titulo" id="e3-titulo">Asesorías para vender</span>
+                  </span>
+                </span>
+                <span class="tarjeta__cara tarjeta__cara--atras">
+                  <span class="tarjeta__num" aria-hidden="true">III · Asesorías</span>
+                  <span class="tarjeta__texto" id="e3-texto">Asesorías sobre cálculo de costos, fijación de precios y promoción en redes sociales, con ejemplos sencillos y herramientas digitales gratuitas, para establecer sus precios de venta y conseguir sus primeros clientes.</span>
+                </span>
+              </button>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== CARA EXTERIOR ===================== -->
+
+      <!-- Solapa · Quiénes somos (1/2) -->
+      <section class="face face--back" data-face="quienes-a" data-col="3" aria-labelledby="h-quienes">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num kicker__num--solapa" aria-hidden="true"><svg class="icon"><use href="#i-flame"/></svg></span>Quiénes somos</p>
+          <h2 id="h-quienes">Somos Auram <span class="h2-sub">S.A. de C.V.</span></h2>
+          <p class="entrada">Microempresa de <strong>velas aromáticas artesanales</strong> con figuras y diseños originales, creada en <strong>2026</strong> por estudiantes del CECyT 13 «Ricardo Flores Magón» del IPN.</p>
+          <p>Nacimos al identificar el <strong>estrés, la presión académica y el agotamiento</strong> que viven los estudiantes, para ofrecer productos que generen <strong>ambientes relajantes</strong>.</p>
+          <div class="bloque">
+            <p class="bloque__titulo"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Misión</p>
+            <p>Producimos y comercializamos velas aromáticas artesanales para <strong>jóvenes de 15 a 20 años</strong> que buscan un estilo y diseño únicos para ambientar sus espacios. Nos distingue nuestra gran variedad de <strong>formas y esencias exclusivas</strong>, guiados por la responsabilidad ambiental y el respeto a las necesidades de nuestros clientes.</p>
+          </div>
+          <a class="redes" href="https://www.instagram.com/auram_.oficial/" target="_blank" rel="noopener">
+            <span class="redes__icono" aria-hidden="true"><svg class="icon"><use href="#i-camera"/></svg></span>
+            <span><span class="redes__titulo">Síguenos en Instagram</span><span class="redes__usuario">@auram_.oficial</span></span>
+            <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+          </a>
+          <img class="ilus ilus--deco" src="img/velas-decoracion.svg" width="160" height="110" alt="Ilustración: velas de Auram con forma de copo de nieve, casita y angelito.">
+        </div>
+      </section>
+
+      <!-- Solapa · Quiénes somos (2/2) -->
+      <section class="face face--back" data-face="quienes-b" data-col="2" aria-labelledby="h-vision">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num kicker__num--solapa" aria-hidden="true"><svg class="icon"><use href="#i-flame"/></svg></span>Quiénes somos</p>
+          <h2 id="h-vision">Visión y valores</h2>
+          <div class="bloque">
+            <p class="bloque__titulo"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>Visión</p>
+            <p>Consolidarnos como una pequeña empresa <strong>líder y referente</strong> en velas aromáticas a nivel local y juvenil, con un posicionamiento sólido e <strong>incrementando nuestra cobertura en un 60 %</strong> con productos artesanales de alta calidad que decoren y armonicen los espacios. Meta: <strong>2028</strong>.</p>
+          </div>
+          <h3 class="h3">Nuestros valores</h3>
+          <p class="ayuda"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Toca un valor para conocerlo.</p>
+          <div class="valores" role="group" aria-label="Valores de Auram">
+            <button class="valor" type="button" aria-pressed="false" aria-controls="valor-texto" data-texto="Cuidamos el entorno natural con material biodegradable y procesos artesanales que no dañan el medio ambiente.">
+              <span class="valor__icono" aria-hidden="true"><svg class="icon"><use href="#i-leaf"/></svg></span>Sustentabilidad</button>
+            <button class="valor" type="button" aria-pressed="false" aria-controls="valor-texto" data-texto="Cuidamos minuciosamente el aroma y el diseño de cada vela.">
+              <span class="valor__icono" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>Calidad</button>
+            <button class="valor" type="button" aria-pressed="false" aria-controls="valor-texto" data-texto="Tratamos con dignidad y valor a todas las personas, dentro y fuera de la empresa, especialmente a nuestros clientes.">
+              <span class="valor__icono" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>Respeto</button>
+            <button class="valor" type="button" aria-pressed="false" aria-controls="valor-texto" data-texto="Fomentamos la colaboración, el respeto y la comunicación entre todos los integrantes.">
+              <span class="valor__icono" aria-hidden="true"><svg class="icon"><use href="#i-team"/></svg></span>Trabajo en equipo</button>
+          </div>
+          <p class="valor-texto" id="valor-texto" aria-live="polite"><span class="valor-texto__vacio">Aquí aparecerá la descripción del valor que elijas.</span></p>
+          <img class="ilus ilus--deco ilus--esencias" src="img/esencias.svg" width="160" height="110" alt="Ilustración: los aromas de Auram (lavanda, vainilla, naranja, menta, limón y romero) junto a un frasco de esencia.">
+        </div>
+      </section>
+
+      <!-- Panel 6 · Contraportada -->
+      <section class="face face--back" data-face="contraportada" data-col="1" aria-labelledby="h-constancia">
+        <div class="face__body">
+          <p class="kicker"><span class="kicker__num">06</span>Contraportada</p>
+          <h2 id="h-constancia">Obtén tu constancia</h2>
+          <p class="qr-ayuda"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>Escanea el código con la cámara de tu celular.</p>
+          <div class="qr" id="qr" role="img" aria-label="Código QR que abre la página del taller: ulisesgp.github.io/taller"></div>
+          <a class="btn btn--primario btn--bloque" id="enlace-taller" href="https://ulisesgp.github.io/taller/" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>Abrir la página del taller<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+          </a>
+          <p class="url">ulisesgp.github.io/taller</p>
+
+          <div class="equipo">
+            <p class="equipo__titulo"><svg class="icon" aria-hidden="true"><use href="#i-team"/></svg>Equipo 6 · Grupo 5IM3</p>
+            <ul class="equipo__lista">
+              <li>Castro Matías María Fernanda</li>
+              <li>Espinosa Alvarado Atala Geraldine</li>
+              <li>Guerrero Pareja Ulises Aaron</li>
+              <li>López Segundo Valeria</li>
+              <li>Mancilla Hernández Rebeca</li>
+              <li>Quintero Flores Brandon Manuel</li>
+              <li>Sandoval Mata Saraí</li>
+            </ul>
+            <p class="escuela"><svg class="icon" aria-hidden="true"><use href="#i-school"/></svg><span>Ética y Responsabilidad Social<br>Instituto Politécnico Nacional · CECyT No. 13 «Ricardo Flores Magón»</span></p>
+          </div>
+
+          <div class="fuentes">
+            <button class="btn btn--suave btn--bloque" type="button" aria-expanded="false" aria-controls="pop-fuentes" data-pop="pop-fuentes">
+              <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Fuentes de información<svg class="icon chev" aria-hidden="true"><use href="#i-chev"/></svg>
+            </button>
+            <div class="pop pop--fuentes" id="pop-fuentes" role="region" aria-label="Fuentes de información" hidden>
+              <p class="pop__titulo">Fuentes de información</p>
+              <ol class="fuentes__lista">
+                <li><a href="https://inegi.org.mx/app/saladeprensa/noticia/10093" target="_blank" rel="noopener">INEGI · Sala de prensa, noticia 10093<span class="fuentes__url">inegi.org.mx/app/saladeprensa/noticia/10093</span></a></li>
+                <li><a href="https://www.deet.trabajo.cdmx.gob.mx/otras-variables-laborales/jovenes-en-la-ciudad-de-mexico" target="_blank" rel="noopener">DEET CDMX · Jóvenes en la Ciudad de México<span class="fuentes__url">deet.trabajo.cdmx.gob.mx/otras-variables-laborales/jovenes-en-la-ciudad-de-mexico</span></a></li>
+                <li><a href="https://share.google/C39pdAUW52mgQwjfo" target="_blank" rel="noopener">Inclusión Financiera | Comisión Nacional Bancaria y de Valores | gob.mx<span class="fuentes__url">share.google/C39pdAUW52mgQwjfo</span></a></li>
+                <li><a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf" target="_blank" rel="noopener">INEGI · Boletín IOE2026_11 (PDF)<span class="fuentes__url">inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf</span></a></li>
+                <li><a href="https://www.iese.edu/media/research/pdfs/ST-0320.pdf" target="_blank" rel="noopener">IESE · Documento ST-0320 (PDF)<span class="fuentes__url">iese.edu/media/research/pdfs/ST-0320.pdf</span></a></li>
+              </ol>
+              <button class="pop__cerrar" type="button" aria-label="Cerrar fuentes de información"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 1 · Portada -->
+      <section class="face face--back face--portada" data-face="portada" data-col="0" aria-labelledby="h-portada">
+        <div class="face__body">
+          <img class="portada__logo" src="img/logo/auram-logo.png" width="634" height="873" alt="Logotipo de Auram, velas aromáticas artesanales: una letra A con una flama al centro.">
+          <p class="portada__sello">Programa de responsabilidad social</p>
+          <h2 class="portada__titulo" id="h-portada">Del molde a tu vela</h2>
+          <p class="portada__sub">Taller gratuito y en línea</p>
+          <img class="ilus portada__velas" data-svg-inline src="img/portada-velas.svg" width="260" height="180" alt="Ilustración: velas de Auram encendidas con forma de pino, nochebuena y pingüino, rodeadas de naranja, lavanda y menta.">
+          <p class="portada__bienvenida">¡Te damos la bienvenida! Aprende a crear velas aromáticas desde casa y da el primer paso hacia tu propio emprendimiento.</p>
+          <button class="btn btn--primario btn--grande" id="btn-abrir" type="button">
+            <svg class="icon" aria-hidden="true"><use href="#i-open"/></svg><span id="btn-abrir-texto">Abrir folleto</span>
+          </button>
+          <p class="portada__pie">Práctica No. 4 · Guía de responsabilidad social para mi empresa</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <nav class="controles" aria-label="Navegación del folleto">
+    <button class="btn btn--nav" id="btn-anterior" type="button" aria-label="Anterior">
+      <svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg><span class="hide-xs" aria-hidden="true">Anterior</span>
+    </button>
+    <div class="progreso">
+      <ol class="puntos-nav" id="puntos-nav"></ol>
+      <p class="progreso__texto"><span id="paso-texto" aria-live="polite"></span><span class="progreso__teclas hide-sm" aria-hidden="true"> · usa las flechas ← → del teclado</span></p>
+    </div>
+    <button class="btn btn--nav btn--nav-sig" id="btn-siguiente" type="button" aria-label="Siguiente">
+      <span class="hide-xs" aria-hidden="true">Siguiente</span><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg>
+    </button>
+  </nav>
+
+  <script src="js/qr.js"></script>
+  <script src="js/folleto.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" role="img" aria-labelledby="tv"><title id="tv">Velas de Auram con forma de copo de nieve, casita y angelito</title>
+<style>
+  .vd-flama { transform-box: fill-box; transform-origin: 50% 100%; }
+  .vd-tw { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: no-preference) {
+    .vd-flama { animation: vd-flama 2.5s ease-in-out infinite; }
+    .vd-flama--b { animation-delay: -.9s; animation-duration: 2.9s; }
+    .vd-flama--c { animation-delay: -1.6s; animation-duration: 2.2s; }
+    .vd-ventana { animation: vd-luz 3s ease-in-out infinite; }
+    .vd-tw { animation: vd-tw 3.4s ease-in-out infinite; }
+  }
+  @keyframes vd-flama { 0%, 100% { transform: scale(1) rotate(-2deg); } 50% { transform: scale(.94, 1.08) rotate(2deg); } }
+  @keyframes vd-luz { 0%, 100% { fill: #F0B24A; } 50% { fill: #FFD98A; } }
+  @keyframes vd-tw { 0%, 100% { opacity: .2; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+</style>
+<ellipse cx="80" cy="103" rx="72" ry="5" fill="#4A141D" opacity=".12"/>
+<g stroke="#4A141D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <!-- copo de nieve -->
+  <g transform="translate(32 76)" fill="#CFE6F2">
+    <rect x="-4.5" y="-26" width="9" height="52" rx="4.5"/>
+    <rect x="-4.5" y="-26" width="9" height="52" rx="4.5" transform="rotate(60)"/>
+    <rect x="-4.5" y="-26" width="9" height="52" rx="4.5" transform="rotate(120)"/>
+    <g fill="none" stroke-width="1.8">
+      <path d="M-5-19l5 5 5-5"/><path transform="rotate(60)" d="M-5-19l5 5 5-5"/><path transform="rotate(120)" d="M-5-19l5 5 5-5"/>
+      <path transform="rotate(180)" d="M-5-19l5 5 5-5"/><path transform="rotate(240)" d="M-5-19l5 5 5-5"/><path transform="rotate(300)" d="M-5-19l5 5 5-5"/>
+    </g>
+    <circle r="8" fill="#FFFAF2"/>
+  </g>
+  <path d="M32 50v-6" stroke-width="2"/>
+  <!-- casita -->
+  <path d="M88 44V34h7v16" fill="#FFFAF2"/>
+  <path d="M60 66h40v36H60z" fill="#FFFAF2"/>
+  <path d="M54 68l26-24 26 24z" fill="#7E1F2B"/>
+  <path d="M75 102V90a5 5 0 0 1 10 0v12" fill="#D9A9AD"/>
+  <rect class="vd-ventana" x="65" y="73" width="9" height="9" rx="1.5" fill="#F0B24A" stroke-width="1.8"/>
+  <rect class="vd-ventana" x="86" y="73" width="9" height="9" rx="1.5" fill="#F0B24A" stroke-width="1.8"/>
+  <path d="M80 44v-6" stroke-width="2"/>
+  <!-- angelito -->
+  <path d="M128 66c-9-11-22-8-21 2c1 8 10 11 19 8M132 66c9-11 22-8 21 2c-1 8-10 11-19 8" fill="#F6E8E4"/>
+  <path d="M130 60l-14 42h28z" fill="#FFFAF2"/>
+  <path d="M124 82l6 4 6-4" fill="none" stroke-width="1.8"/>
+  <circle cx="130" cy="55" r="8" fill="#FFFAF2"/>
+  <ellipse cx="130" cy="43.5" rx="8" ry="2.6" fill="none" stroke="#C9963F" stroke-width="2.2"/>
+  <path d="M130 47v-9" stroke-width="2"/>
+</g>
+<g class="vd-flama"><path d="M32 23c7 6.4 7.4 13.4 0 16.8c-7.4-3.4-7-10.4 0-16.8z" fill="#F0B24A" stroke="#4A141D" stroke-width="2" stroke-linejoin="round"/></g>
+<g class="vd-flama vd-flama--b"><path d="M80 17c7 6.4 7.4 13.4 0 16.8c-7.4-3.4-7-10.4 0-16.8z" fill="#F0B24A" stroke="#4A141D" stroke-width="2" stroke-linejoin="round"/></g>
+<g class="vd-flama vd-flama--c"><path d="M130 17c7 6.4 7.4 13.4 0 16.8c-7.4-3.4-7-10.4 0-16.8z" fill="#F0B24A" stroke="#4A141D" stroke-width="2" stroke-linejoin="round"/></g>
+<path class="vd-tw" d="M152 20l1.8 5.4 5.4 1.8-5.4 1.8-1.8 5.4-1.8-5.4-5.4-1.8 5.4-1.8z" fill="#E3B868"/>
+<path class="vd-tw" style="animation-delay:-1.5s" d="M8 22l1.5 4.5 4.5 1.5-4.5 1.5L8 34l-1.5-4.5L2 28l4.5-1.5z" fill="#E3B868"/>
+</svg>

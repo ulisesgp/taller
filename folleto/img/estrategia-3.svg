@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-labelledby="t3"><title id="t3">Calculadora, etiqueta de precio, gráfica en crecimiento y velas de pino y pingüino listas para vender</title>
+<style>
+  .e3-barra, .e3-flama, .e3-tag, .e3-tw { transform-box: fill-box; }
+  .e3-barra { transform-origin: 50% 100%; }
+  .e3-flama { transform-origin: 50% 100%; }
+  .e3-tag { transform-origin: 0% 50%; }
+  .e3-tw { transform-origin: center; }
+  @media (prefers-reduced-motion: no-preference) {
+    .e3-barra { animation: e3-barra 3.6s ease-in-out infinite; }
+    .e3-barra--b { animation-delay: .15s; } .e3-barra--c { animation-delay: .3s; } .e3-barra--d { animation-delay: .45s; }
+    .e3-flecha { animation: e3-flecha 3.6s ease-in-out infinite; }
+    .e3-flama { animation: e3-flama 2.4s ease-in-out infinite; }
+    .e3-flama--b { animation-delay: -1.1s; }
+    .e3-tag { animation: e3-tag 3s ease-in-out infinite; }
+    .e3-tw { animation: e3-tw 3s ease-in-out infinite; }
+  }
+  @keyframes e3-barra { 0%, 100% { transform: scaleY(.85); } 50% { transform: scaleY(1); } }
+  @keyframes e3-flecha { 0%, 100% { transform: translate(0, 2px); } 50% { transform: translate(2px, -2px); } }
+  @keyframes e3-flama { 0%, 100% { transform: scale(1) rotate(-2deg); } 50% { transform: scale(.94, 1.08) rotate(2deg); } }
+  @keyframes e3-tag { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+  @keyframes e3-tw { 0%, 100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+</style>
+<g stroke="#4A141D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="100" cy="82" rx="92" ry="66" fill="#F6E8E4" stroke="none"/>
+<ellipse cx="104" cy="140" rx="84" ry="6" fill="#4A141D" opacity=".12" stroke="none"/>
+<!-- gráfica en crecimiento -->
+<rect x="72" y="14" width="98" height="68" rx="7" fill="#FFFAF2"/>
+<path d="M82 72h80" stroke-width="1.6"/>
+<rect class="e3-barra" x="86" y="58" width="11" height="14" rx="2" fill="#D9A9AD" stroke-width="1.6"/>
+<rect class="e3-barra e3-barra--b" x="103" y="50" width="11" height="22" rx="2" fill="#A8505B" stroke-width="1.6"/>
+<rect class="e3-barra e3-barra--c" x="120" y="40" width="11" height="32" rx="2" fill="#D9A9AD" stroke-width="1.6"/>
+<rect class="e3-barra e3-barra--d" x="137" y="29" width="11" height="43" rx="2" fill="#7E1F2B" stroke-width="1.6"/>
+<g class="e3-flecha">
+  <path d="M86 50l18-9 16-3 22-16" fill="none" stroke="#D9822B" stroke-width="2.6"/>
+  <path d="M133 21l9 1-2 9" fill="none" stroke="#D9822B" stroke-width="2.6"/>
+</g>
+<!-- calculadora -->
+<rect x="16" y="40" width="52" height="84" rx="8" fill="#7E1F2B"/>
+<rect x="23" y="48" width="38" height="15" rx="2.5" fill="#E3B868" stroke-width="1.6"/>
+<path d="M44 55.5h12" stroke-width="2"/>
+<g fill="#FFFAF2" stroke-width="1.3">
+<rect x="23" y="69" width="10" height="9" rx="2"/><rect x="37" y="69" width="10" height="9" rx="2"/><rect x="51" y="69" width="10" height="9" rx="2"/>
+<rect x="23" y="82" width="10" height="9" rx="2"/><rect x="37" y="82" width="10" height="9" rx="2"/><rect x="51" y="82" width="10" height="9" rx="2"/>
+<rect x="23" y="95" width="10" height="9" rx="2"/><rect x="37" y="95" width="10" height="9" rx="2"/><rect x="51" y="95" width="10" height="9" rx="2"/>
+</g>
+<rect x="23" y="108" width="38" height="9" rx="2.5" fill="#F0B24A" stroke-width="1.3"/>
+<!-- velas listas para vender: pino y pingüino -->
+<path d="M100 134h86" stroke-width="2"/>
+<path d="M124 96l12 15h-5l10 12h-6l10 11h-42l10-11h-6l10-12h-5z" fill="#86A97C"/>
+<path d="M124 96v-5" stroke-width="1.8"/>
+<path class="e3-flama" d="M124 78c5 4.6 5.2 9.6 0 12c-5.2-2.4-5-7.4 0-12z" fill="#F0B24A" stroke-width="1.6"/>
+<path d="M150 112c-5 4-6 10-4 14M174 112c5 4 6 10 4 14" fill="none"/>
+<ellipse cx="162" cy="116" rx="13" ry="18" fill="#9CC8E4"/>
+<ellipse cx="162" cy="121" rx="8" ry="12" fill="#FFFAF2" stroke-width="1.8"/>
+<circle cx="158" cy="106" r="1.6" fill="#4A141D" stroke="none"/><circle cx="166" cy="106" r="1.6" fill="#4A141D" stroke="none"/>
+<path d="M160 110h4l-2 3z" fill="#F0B24A" stroke-width="1.2"/>
+<path d="M162 98v-5" stroke-width="1.8"/>
+<path class="e3-flama e3-flama--b" d="M162 80c5 4.6 5.2 9.6 0 12c-5.2-2.4-5-7.4 0-12z" fill="#F0B24A" stroke-width="1.6"/>
+<!-- etiqueta de precio -->
+<path d="M116 120q-12 0-20-6" fill="none" stroke-width="1.6"/>
+<g class="e3-tag">
+<g transform="rotate(-10 92 112)">
+<path d="M80 100h28a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H80l-9-12z" fill="#F0B24A"/>
+<circle cx="80" cy="112" r="2.8" fill="#FFFAF2" stroke-width="1.6"/>
+<text x="97" y="118.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#4A141D" stroke="none">$</text>
+</g>
+</g>
+</g>
+<path class="e3-tw" d="M182 46l1.8 5.4 5.4 1.8-5.4 1.8-1.8 5.4-1.8-5.4-5.4-1.8 5.4-1.8z" fill="#E3B868"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-labelledby="t2"><title id="t2">Laptop con la página del taller: una vela de estrella, la lista de materiales y un certificado</title>
+<style>
+  .e2-flama, .e2-sello, .e2-tw { transform-box: fill-box; }
+  .e2-flama { transform-origin: 50% 100%; }
+  .e2-sello, .e2-tw { transform-origin: center; }
+  @media (prefers-reduced-motion: no-preference) {
+    .e2-flama { animation: e2-flama 2.4s ease-in-out infinite; }
+    .e2-sello { animation: e2-sello 3.2s ease-in-out infinite; }
+    .e2-linea { animation: e2-linea 3.2s ease-in-out infinite; }
+    .e2-linea--b { animation-delay: .25s; } .e2-linea--c { animation-delay: .5s; } .e2-linea--d { animation-delay: .75s; }
+    .e2-tw { animation: e2-tw 3s ease-in-out infinite; }
+  }
+  @keyframes e2-flama { 0%, 100% { transform: scale(1) rotate(-2deg); } 50% { transform: scale(.94, 1.08) rotate(2deg); } }
+  @keyframes e2-sello { 0%, 100% { transform: rotate(0) scale(1); } 50% { transform: rotate(-8deg) scale(1.08); } }
+  @keyframes e2-linea { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes e2-tw { 0%, 100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+</style>
+<g stroke="#4A141D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="100" cy="82" rx="92" ry="66" fill="#F6E8E4" stroke="none"/>
+<ellipse cx="96" cy="146" rx="80" ry="6" fill="#4A141D" opacity=".12" stroke="none"/>
+<!-- laptop -->
+<rect x="28" y="18" width="124" height="84" rx="7" fill="#7E1F2B"/>
+<rect x="35" y="25" width="110" height="70" rx="2.5" fill="#FFFAF2" stroke-width="1.6"/>
+<rect x="35" y="25" width="110" height="9" fill="#F6E8E4" stroke-width="1.6"/>
+<circle cx="41" cy="29.5" r="1.6" fill="#D9822B" stroke="none"/><circle cx="47" cy="29.5" r="1.6" fill="#E3B868" stroke="none"/><circle cx="53" cy="29.5" r="1.6" fill="#A8505B" stroke="none"/>
+<path d="M16 103h148l-9 12H25z" fill="#D9A9AD"/>
+<path d="M78 103h24" stroke-width="2"/>
+<!-- tarjeta con vela de estrella -->
+<rect x="40" y="39" width="38" height="50" rx="3.5" fill="#F6E8E4" stroke-width="1.5"/>
+<path d="M59 60l4 8.2 9 1.3-6.5 6.3 1.5 9-8-4.2-8 4.2 1.5-9-6.5-6.3 9-1.3z" fill="#E3B868" stroke-width="1.5"/>
+<path d="M59 60v-5" stroke-width="1.4"/>
+<path class="e2-flama" d="M59 44c4.5 4 4.6 8.4 0 10.4c-4.6-2-4.5-6.4 0-10.4z" fill="#F0B24A" stroke-width="1.4"/>
+<!-- lista de materiales: cera, mecha, esencia y molde -->
+<rect x="84" y="40" width="9" height="9" rx="2" fill="#E3B868" stroke-width="1.3"/>
+<rect class="e2-linea" x="97" y="42.5" width="40" height="4" rx="2" fill="#D9A9AD" stroke="none"/>
+<path d="M88.5 52.5v8" stroke-width="1.5"/><circle cx="88.5" cy="61.5" r="2.3" fill="#4A141D" stroke="none"/>
+<rect class="e2-linea e2-linea--b" x="97" y="55" width="32" height="4" rx="2" fill="#D9A9AD" stroke="none"/>
+<rect x="85.5" y="67.5" width="6.5" height="7.5" rx="1.8" fill="#A8505B" stroke-width="1.3"/><rect x="87" y="64.5" width="3.5" height="3" fill="#4A141D" stroke="none"/>
+<rect class="e2-linea e2-linea--c" x="97" y="68" width="36" height="4" rx="2" fill="#D9A9AD" stroke="none"/>
+<path d="M88.5 78l1.5 3.2 3.4.4-2.5 2.3.7 3.4-3.1-1.7-3.1 1.7.7-3.4-2.5-2.3 3.4-.4z" fill="#FFFAF2" stroke-width="1.2"/>
+<rect class="e2-linea e2-linea--d" x="97" y="81" width="28" height="4" rx="2" fill="#D9A9AD" stroke="none"/>
+<!-- certificado -->
+<g transform="rotate(8 150 104)">
+<rect x="118" y="80" width="62" height="46" rx="3" fill="#FFFAF2"/>
+<rect x="123" y="85" width="52" height="36" rx="1.5" fill="none" stroke="#E3B868" stroke-width="1.8"/>
+<rect x="130" y="91" width="38" height="4" rx="2" fill="#7E1F2B" stroke="none"/>
+<rect x="134" y="99" width="30" height="3" rx="1.5" fill="#D9A9AD" stroke="none"/>
+<rect x="130" y="105" width="22" height="3" rx="1.5" fill="#D9A9AD" stroke="none"/>
+<path d="M160 116l-3 12 5-3 3 4 1-12" fill="#7E1F2B" stroke-width="1.5"/>
+<g class="e2-sello">
+  <circle cx="163" cy="113" r="7" fill="#F0B24A" stroke-width="1.8"/>
+  <path d="M160 113l2 2 4-4" fill="none" stroke-width="1.6"/>
+</g>
+</g>
+</g>
+<path class="e2-tw" d="M18 28l1.8 5.4 5.4 1.8-5.4 1.8-1.8 5.4-1.8-5.4-5.4-1.8 5.4-1.8z" fill="#E3B868"/>
+<path class="e2-tw" style="animation-delay:-1.5s" d="M176 38l1.8 5.4 5.4 1.8-5.4 1.8-1.8 5.4-1.8-5.4-5.4-1.8 5.4-1.8z" fill="#E3B868"/>
+</svg>

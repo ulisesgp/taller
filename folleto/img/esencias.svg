@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" role="img" aria-labelledby="te"><title id="te">Los aromas de Auram: lavanda, vainilla, naranja, menta, limón y romero, junto a un frasco de esencia</title>
+<style>
+  .ar-sway { transform-box: fill-box; transform-origin: 50% 100%; }
+  .ar-gota { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: no-preference) {
+    .ar-sway { animation: ar-sway 4s ease-in-out infinite; }
+    .ar-sway--b { animation-delay: -2s; animation-duration: 4.6s; }
+    .ar-gota { animation: ar-gota 2.8s ease-in infinite; }
+  }
+  @keyframes ar-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+  @keyframes ar-gota { 0% { transform: translateY(6px); opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(-6px); opacity: 0; } }
+</style>
+<ellipse cx="80" cy="103" rx="72" ry="5" fill="#4A141D" opacity=".12"/>
+<g stroke="#4A141D" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+  <!-- lavanda -->
+  <g class="ar-sway">
+    <path d="M20 102c1-20 4-38 10-56" fill="none" stroke="#6E8F5E" stroke-width="2"/>
+    <g fill="#9C7BC0" stroke-width="1.5">
+      <ellipse cx="30" cy="44" rx="3.4" ry="5" transform="rotate(20 30 44)"/>
+      <ellipse cx="25.5" cy="53" rx="3.4" ry="5" transform="rotate(-25 25.5 53)"/>
+      <ellipse cx="31.5" cy="57" rx="3.4" ry="5" transform="rotate(30 31.5 57)"/>
+      <ellipse cx="23.5" cy="64" rx="3.4" ry="5" transform="rotate(-25 23.5 64)"/>
+      <ellipse cx="29" cy="69" rx="3.4" ry="5" transform="rotate(30 29 69)"/>
+    </g>
+  </g>
+  <!-- romero -->
+  <g class="ar-sway ar-sway--b">
+    <path d="M44 102c-1-14 0-28 4-40" fill="none" stroke="#5B7A4C" stroke-width="1.8"/>
+    <path d="M47 68l-6-4M47 68l6-5M46 78l-6-3M46 78l6-4M45 88l-6-3M45 88l6-4M45 96l-5-2M45 96l5-3" stroke="#5B7A4C" stroke-width="2.4"/>
+  </g>
+  <!-- frasco de esencia -->
+  <rect x="60" y="54" width="34" height="46" rx="8" fill="#7E1F2B"/>
+  <rect x="65.5" y="66" width="23" height="21" rx="3.5" fill="#FFFAF2" stroke-width="1.6"/>
+  <path d="M77 70c3.4 3.1 3.6 6.4 0 8.1c-3.6-1.7-3.4-5 0-8.1z" fill="#F0B24A" stroke-width="1.3"/>
+  <rect x="67" y="43" width="20" height="11" rx="3" fill="#4A141D"/>
+  <path d="M72 43V32a5 5 0 0 1 10 0v11" fill="#D9A9AD"/>
+  <!-- naranja y limón (rodajas) -->
+  <circle cx="124" cy="88" r="12" fill="#F3A541"/>
+  <circle cx="124" cy="88" r="8" fill="#FFD58A" stroke-width="1.3"/>
+  <path d="M124 80v16M116 88h16M118.3 82.3l11.4 11.4M129.7 82.3l-11.4 11.4" stroke="#F3A541" stroke-width="1.1"/>
+  <circle cx="146" cy="91" r="10" fill="#F2D857"/>
+  <circle cx="146" cy="91" r="6.6" fill="#FFF3A6" stroke-width="1.3"/>
+  <path d="M146 84.4v13.2M139.4 91h13.2M141.3 86.3l9.4 9.4M150.7 86.3l-9.4 9.4" stroke="#F2D857" stroke-width="1.1"/>
+  <!-- vainilla -->
+  <path d="M98 101c12-2 24-3 36-1" fill="none" stroke="#5A3420" stroke-width="3"/>
+  <g transform="translate(108 94)" fill="#FFF6DA" stroke-width="1.5">
+    <ellipse rx="3.2" ry="6.4" transform="translate(0 -5.5)"/>
+    <ellipse rx="3.2" ry="6.4" transform="rotate(72) translate(0 -5.5)"/>
+    <ellipse rx="3.2" ry="6.4" transform="rotate(144) translate(0 -5.5)"/>
+    <ellipse rx="3.2" ry="6.4" transform="rotate(216) translate(0 -5.5)"/>
+    <ellipse rx="3.2" ry="6.4" transform="rotate(288) translate(0 -5.5)"/>
+    <circle r="2.3" fill="#E3B868"/>
+  </g>
+  <!-- menta -->
+  <g class="ar-sway">
+    <path d="M100 66c-3-10 3-18 13-19c1 10-5 18-13 19z" fill="#7DB36B"/>
+    <path d="M100 66c4-5 8-11 12-18" fill="none" stroke-width="1.3"/>
+    <path d="M100 68c-9 0-15-6-15-14c9-1 15 5 15 14z" fill="#9CCB89"/>
+  </g>
+</g>
+<!-- aroma que sube -->
+<g fill="none" stroke="#D9A9AD" stroke-width="2" stroke-linecap="round">
+  <path class="ar-gota" d="M72 22c-3-4 3-6 0-10s3-6 0-9"/>
+  <path class="ar-gota" style="animation-delay:-1.4s" d="M83 22c-3-4 3-6 0-10s3-6 0-9"/>
+</g>
+</svg>
