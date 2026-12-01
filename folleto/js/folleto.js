@@ -495,6 +495,7 @@
 
   document.addEventListener('keydown', function (e) {
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (document.querySelector('dialog[open]')) return; // el asistente o la calculadora están abiertos
     var t = e.target;
     if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
     switch (e.key) {
@@ -597,4 +598,10 @@
   inlineSvgs();
   counters.forEach(function (c) { if (!reduced()) c.el.textContent = c.text(0); });
   setMode(sheetMQ.matches ? 'sheet' : 'pages');
+
+  // Para el asistente y la calculadora: ir a un panel desde fuera del folleto
+  window.Folleto = {
+    irA: function (faceId) { goTo(indexForFace(faceId)); },
+    reducido: reduced
+  };
 })();

@@ -53,6 +53,9 @@
     <symbol id="a-lavanda" viewBox="0 0 24 24"><path d="M7 23c1-7 3-13 7-20" fill="none" stroke="#7D9A6C" stroke-width="1.4" stroke-linecap="round"/><g fill="#B49AD4"><ellipse cx="14" cy="4" rx="1.6" ry="2.4" transform="rotate(25 14 4)"/><ellipse cx="11.5" cy="8" rx="1.6" ry="2.4" transform="rotate(-25 11.5 8)"/><ellipse cx="14.5" cy="9.5" rx="1.6" ry="2.4" transform="rotate(30 14.5 9.5)"/><ellipse cx="10.5" cy="12.5" rx="1.6" ry="2.4" transform="rotate(-25 10.5 12.5)"/><ellipse cx="13" cy="14.5" rx="1.6" ry="2.4" transform="rotate(30 13 14.5)"/></g></symbol>
     <symbol id="a-naranja" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#F3A541"/><circle cx="12" cy="12" r="7" fill="#FFD58A"/><path d="M12 5v14M5 12h14M7 7l10 10M17 7 7 17" stroke="#F3A541" stroke-width="1"/></symbol>
     <symbol id="a-menta" viewBox="0 0 24 24"><path d="M5 21C3 12 9 4 20 3c1 11-6 18-15 18z" fill="#8CC27A"/><path d="M5 21C9 15 13 9 19 4" fill="none" stroke="#5E8F4E" stroke-width="1.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5.1A8 8 0 1 1 21 12z"/></symbol>
     <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6.5-4.5-9.5-.6 2.2-1.6 3.6-3 4.5C11 7.5 10 4.8 10 2 7 4.5 5 8.6 5 12.5A7 7 0 0 0 12 22z"/><path d="M12 22a3 3 0 0 0 3-3c0-2-1.6-3-3-5-1.4 2-3 3-3 5a3 3 0 0 0 3 3z"/></symbol>
   </svg>
 
@@ -62,9 +65,21 @@
       <span class="brand__text"><span class="brand__name">Auram</span><span class="brand__prog">Aromas que abrazan tu hogar</span></span>
     </h1>
     <div class="topbar__actions">
-      <button class="btn btn--ghost" id="btn-pantalla" type="button" aria-label="Pantalla completa" hidden>
+      <button class="btn btn--ghost" id="btn-pantalla" type="button" aria-label="Pantalla completa" title="Pantalla completa" hidden>
         <svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg><span class="hide-md" aria-hidden="true">Pantalla completa</span>
       </button>
+      <button class="btn btn--ghost" id="btn-calc" type="button" aria-label="Calculadora de precios" title="Calculadora de precios" aria-haspopup="dialog" data-abrir-calc>
+        <svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg><span class="hide-md" aria-hidden="true">Calculadora</span>
+      </button>
+      <span class="vela-lanzador">
+        <button class="btn btn--vela" id="btn-vela" type="button" aria-label="Pregúntale a Vela, la asistente de Auram" title="Pregúntale a Vela" aria-haspopup="dialog">
+          <span class="btn-vela__icono" aria-hidden="true"><svg class="icon"><use href="#i-flame"/></svg></span><span class="btn-vela__texto" aria-hidden="true">Pregúntale a Vela</span>
+        </button>
+        <span class="vela-saludo" id="vela-saludo" role="status" hidden>
+          <span>¡Hola! Soy <strong>Vela</strong>. ¿Tienes dudas del taller?</span>
+          <button class="vela-saludo__cerrar" type="button" aria-label="Ocultar mensaje"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </span>
+      </span>
       <button class="btn btn--ghost" id="btn-cara" type="button">
         <svg class="icon" aria-hidden="true"><use href="#i-flip"/></svg><span id="btn-cara-texto">Ver interior</span>
       </button>
@@ -242,6 +257,9 @@
               </button>
             </li>
           </ol>
+          <button class="btn btn--suave btn--bloque btn--calc" type="button" data-abrir-calc aria-haspopup="dialog">
+            <svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg>Calcula el precio de tu vela
+          </button>
         </div>
       </section>
 
@@ -370,7 +388,104 @@
     </button>
   </nav>
 
+  <!-- ===================== Vela, la asistente ===================== -->
+  <dialog class="dialogo dialogo--chat" id="dlg-vela" aria-labelledby="vela-titulo">
+    <header class="dialogo__cabecera">
+      <span class="chat__avatar" aria-hidden="true"><svg class="icon"><use href="#i-flame"/></svg></span>
+      <div class="dialogo__titulos">
+        <h2 class="dialogo__titulo" id="vela-titulo">Vela</h2>
+        <p class="dialogo__sub">Asistente de Auram · responde solo con datos del folleto</p>
+      </div>
+      <button class="dialogo__cerrar" type="button" data-cerrar aria-label="Cerrar asistente"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </header>
+    <div class="chat__mensajes" id="chat-mensajes" role="log" aria-live="polite" aria-label="Conversación con Vela"></div>
+    <div class="chat__sugerencias" id="chat-sugerencias" role="group" aria-label="Preguntas sugeridas"></div>
+    <form class="chat__form" id="chat-form" autocomplete="off">
+      <label class="visually-hidden" for="chat-texto">Escribe tu pregunta</label>
+      <input class="chat__entrada" id="chat-texto" type="text" maxlength="200" placeholder="Escribe tu pregunta…" enterkeyhint="send">
+      <button class="chat__enviar" type="submit" aria-label="Enviar pregunta"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button>
+    </form>
+  </dialog>
+
+  <!-- ===================== Calculadora de precios ===================== -->
+  <dialog class="dialogo dialogo--calc" id="dlg-calc" aria-labelledby="calc-titulo">
+    <header class="dialogo__cabecera">
+      <span class="chat__avatar chat__avatar--calc" aria-hidden="true"><svg class="icon"><use href="#i-calc"/></svg></span>
+      <div class="dialogo__titulos">
+        <h2 class="dialogo__titulo" id="calc-titulo">¿Cuánto gano con mi vela?</h2>
+        <p class="dialogo__sub">Estrategia III · cálculo de costos y fijación de precios</p>
+      </div>
+      <button class="dialogo__cerrar" type="button" data-cerrar aria-label="Cerrar calculadora"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </header>
+    <div class="calc__cuerpo">
+      <form class="calc__form" id="calc-form" novalidate>
+        <fieldset class="calc__grupo">
+          <legend><span class="calc__paso">1</span>¿Cuánto gastaste en materiales?</legend>
+          <p class="calc__ayuda" id="calc-ayuda-materiales">Escribe en pesos lo que pagaste por una tanda de velas.</p>
+          <div class="calc__campos">
+            <div class="campo">
+              <label for="c-cera">Cera</label>
+              <div class="campo__caja"><span aria-hidden="true">$</span><input id="c-cera" name="cera" type="number" inputmode="decimal" min="0" step="any" aria-describedby="calc-ayuda-materiales e-cera"></div>
+              <p class="campo__error" id="e-cera"></p>
+            </div>
+            <div class="campo">
+              <label for="c-mecha">Mechas</label>
+              <div class="campo__caja"><span aria-hidden="true">$</span><input id="c-mecha" name="mecha" type="number" inputmode="decimal" min="0" step="any" aria-describedby="e-mecha"></div>
+              <p class="campo__error" id="e-mecha"></p>
+            </div>
+            <div class="campo">
+              <label for="c-esencia">Esencias</label>
+              <div class="campo__caja"><span aria-hidden="true">$</span><input id="c-esencia" name="esencia" type="number" inputmode="decimal" min="0" step="any" aria-describedby="e-esencia"></div>
+              <p class="campo__error" id="e-esencia"></p>
+            </div>
+            <div class="campo">
+              <label for="c-molde">Moldes <span class="campo__opc">(opcional)</span></label>
+              <div class="campo__caja"><span aria-hidden="true">$</span><input id="c-molde" name="molde" type="number" inputmode="decimal" min="0" step="any" aria-describedby="h-molde e-molde"></div>
+              <p class="campo__ayuda" id="h-molde">Si son caseros o reutilizables, deja 0.</p>
+              <p class="campo__error" id="e-molde"></p>
+            </div>
+            <div class="campo campo--ancho">
+              <label for="c-otros">Otros <span class="campo__opc">(opcional)</span></label>
+              <div class="campo__caja"><span aria-hidden="true">$</span><input id="c-otros" name="otros" type="number" inputmode="decimal" min="0" step="any" aria-describedby="h-otros e-otros"></div>
+              <p class="campo__ayuda" id="h-otros">Empaque, etiquetas, colorante…</p>
+              <p class="campo__error" id="e-otros"></p>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset class="calc__grupo">
+          <legend><span class="calc__paso">2</span>¿Cuántas velas salieron?</legend>
+          <div class="campo">
+            <label class="visually-hidden" for="c-velas">Número de velas</label>
+            <div class="campo__caja campo__caja--num"><input id="c-velas" name="velas" type="number" inputmode="numeric" min="1" step="1" aria-describedby="e-velas"><span aria-hidden="true">velas</span></div>
+            <p class="campo__error" id="e-velas"></p>
+          </div>
+        </fieldset>
+        <fieldset class="calc__grupo">
+          <legend><span class="calc__paso">3</span>¿Cuánta ganancia quieres?</legend>
+          <div class="calc__rango">
+            <label class="visually-hidden" for="c-margen">Porcentaje de ganancia</label>
+            <input id="c-margen" name="margen" type="range" min="0" max="200" step="5" value="50">
+            <output class="calc__margen" id="o-margen" for="c-margen">50 %</output>
+          </div>
+          <p class="calc__ayuda">Es el porcentaje que se suma al costo de cada vela.</p>
+        </fieldset>
+        <div class="calc__botones">
+          <button class="btn btn--suave" type="button" id="calc-ejemplo"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Usar un ejemplo</button>
+          <button class="btn btn--linea" type="reset">Limpiar</button>
+        </div>
+        <p class="calc__aviso" id="calc-aviso" hidden>Ejemplo ilustrativo con precios ficticios: no son precios reales de Auram.</p>
+      </form>
+      <section class="calc__resultado" aria-labelledby="calc-res-titulo">
+        <h3 class="calc__res-titulo" id="calc-res-titulo">Tu resultado</h3>
+        <div id="calc-res"></div>
+        <p class="visually-hidden" id="calc-anuncio" aria-live="polite"></p>
+      </section>
+    </div>
+  </dialog>
+
   <script src="js/qr.js"></script>
   <script src="js/folleto.js"></script>
+  <script src="js/calculadora.js"></script>
+  <script src="js/asistente.js"></script>
 </body>
 </html>

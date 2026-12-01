@@ -19,6 +19,8 @@ folleto-auram/
 │   └── estilos.css       ← colores, letras, tamaños y animaciones
 ├── js/
 │   ├── folleto.js        ← abrir, cerrar, voltear y navegar el folleto
+│   ├── asistente.js      ← Vela, la asistente (preguntas y respuestas)
+│   ├── calculadora.js    ← calculadora «¿Cuánto gano con mi vela?»
 │   └── qr.js             ← genera el código QR dentro de la página (sin internet)
 ├── img/
 │   ├── logo/             ← logotipo y emblema de Auram
@@ -102,7 +104,31 @@ folleto-auram/
 
 ---
 
-## 5. Cómo presentarlo en clase
+## 5. Vela (asistente) y calculadora
+
+### Vela, la asistente de Auram
+- Botón dorado **«Pregúntale a Vela»** en la barra (en celular es un botón redondo flotante).
+- Responde dudas sobre el taller (costo, fecha, modalidad, materiales, inscripción, constancia),
+  los datos, la ISO 26000, las estrategias, Auram (misión, visión, valores, aromas, diseños, pedidos)
+  y el equipo.
+- **No usa inteligencia artificial**: reconoce palabras clave y responde **solo con datos del folleto**.
+  Si le preguntan algo que no está en el folleto, lo dice en lugar de inventar.
+- Algunas respuestas traen botones para ir directo al panel, abrir el Instagram o la calculadora.
+- **Para agregar o cambiar respuestas:** abre `js/asistente.js` y edita la lista `TEMAS`.
+  Cada tema tiene `claves` (palabras sin acentos que lo activan) y `texto` (la respuesta).
+
+### Calculadora «¿Cuánto gano con mi vela?» (Estrategia III)
+- Se abre con el botón de la calculadora en la barra, desde el panel **Estrategias**
+  («Calcula el precio de tu vela») o pidiéndoselo a Vela.
+- Escribes lo que gastaste en cera, mechas, esencias, moldes y otros, cuántas velas salieron
+  y el porcentaje de ganancia. Muestra el costo por vela, el precio sugerido (redondeado a
+  múltiplo de $5) y la ganancia por vela y total.
+- El botón **«Usar un ejemplo»** llena valores ficticios para demostrarla en clase
+  (se avisa que no son precios reales de Auram).
+
+---
+
+## 6. Cómo presentarlo en clase
 
 | Acción | Cómo hacerlo |
 |---|---|
@@ -111,6 +137,8 @@ folleto-auram/
 | Ir directo a un panel | Toca uno de los **puntos** de abajo |
 | Primera / última página | Teclas **Inicio** y **Fin** |
 | Ver la otra cara | **Ver exterior** / **Ver interior** |
+| Preguntarle algo a Vela | Botón dorado **Pregúntale a Vela** |
+| Calcular el precio de una vela | Botón de la calculadora o panel **Estrategias** |
 | Cerrar el folleto | **Cerrar folleto** (vuelve a doblarse) |
 | Pantalla completa (proyector) | Botón con el ícono de las esquinas |
 | En celular | Desliza el dedo a la izquierda o a la derecha |
@@ -125,7 +153,7 @@ Consejo para el proyector: usa una resolución de **1920 × 1080** o **1280 × 7
 
 ---
 
-## 6. Cómo cambiar las ilustraciones por fotos de sus velas
+## 7. Cómo cambiar las ilustraciones por fotos de sus velas
 
 Todas las ilustraciones están en la carpeta **`img`** y se usan desde `index.html`.
 
@@ -167,7 +195,7 @@ con fondo transparente.
 
 ---
 
-## 7. Cambiar textos, colores o el enlace del QR
+## 8. Cambiar textos, colores o el enlace del QR
 
 - **Textos:** todos están en `index.html`. Busca la frase con **Ctrl + F** y cámbiala.
   Cuida no borrar los signos `<` `>` de las etiquetas.
@@ -184,7 +212,7 @@ con fondo transparente.
 
 ---
 
-## 8. Accesibilidad y buenas prácticas incluidas
+## 9. Accesibilidad y buenas prácticas incluidas
 
 - Todos los botones tienen texto o una etiqueta para lectores de pantalla.
 - Foco visible al navegar con **Tab**, y flechas del teclado para cambiar de panel.
@@ -195,7 +223,7 @@ con fondo transparente.
 
 ---
 
-## 9. Créditos
+## 10. Créditos
 
 - Ilustraciones, íconos y diseño: creados para este proyecto (SVG originales).
 - Código QR: `js/qr.js`, basado en el algoritmo de *QR Code generator library* de
