@@ -809,6 +809,7 @@ svg.portada__velas { height: auto; }
   flex: none; width: 32px; height: 32px; border-radius: 50%; border: 0; cursor: pointer;
   display: grid; place-items: center; background: var(--vino-100); color: var(--vino-800);
 }
+[hidden] { display: none !important; }
 .vela-saludo:not([hidden]) { animation: saludo-entra 420ms var(--ease-out); }
 @keyframes saludo-entra { from { opacity: 0; transform: translateY(8px) scale(.96); } to { opacity: 1; transform: none; } }
 
